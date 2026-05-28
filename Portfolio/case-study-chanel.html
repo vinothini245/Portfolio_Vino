@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bleu de Chanel Luxury Perfume - Case Study | Vinothini M</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #050810;
+    --surface: #0c1020;
+    --card: #111827;
+    --border: rgba(255,255,255,0.07);
+    --accent1: #6ee7f7;
+    --accent2: #a78bfa;
+    --accent3: #f472b6;
+    --text: #f0f4ff;
+    --muted: #8892a4;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+  }
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 4rem;
+    background: rgba(5,8,16,0.9);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.3rem;
+    background: linear-gradient(135deg, var(--accent1), var(--accent2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1.2rem;
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+  }
+  .back-btn:hover { border-color: var(--accent1); }
+  .case-study-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 8rem 4rem 4rem;
+  }
+  .hero-image {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 20px;
+    margin: 2rem auto;
+    display: block;
+  }
+  .project-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+  }
+  .project-title span {
+    background: linear-gradient(135deg, var(--accent1), var(--accent2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .section-label {
+    font-size: 0.75rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--accent2);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+  }
+  .section-heading {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 2.5rem 0 1.25rem 0;
+  }
+  .content-block {
+    margin-bottom: 2.5rem;
+  }
+  .content-block p {
+    font-size: 1rem;
+    color: var(--muted);
+    margin-bottom: 1rem;
+    line-height: 1.8;
+  }
+  .content-block ul, .content-block ol {
+    margin-left: 1.5rem;
+    color: var(--muted);
+  }
+  .content-block li {
+    margin-bottom: 0.5rem;
+  }
+  .table-container {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    margin: 1.5rem 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+  th, td {
+    padding: 1rem 1.25rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+  }
+  th {
+    background: rgba(167,139,250,0.08);
+    font-weight: 700;
+    color: var(--accent2);
+  }
+  td {
+    color: var(--text);
+  }
+  tr:last-child td { border-bottom: none; }
+  .wireframe-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 2rem;
+    margin: 1.5rem 0;
+  }
+  .wireframe-box ul {
+    margin-left: 1.5rem;
+  }
+  .wireframe-box li {
+    color: var(--text);
+    margin-bottom: 0.75rem;
+  }
+  .design-highlight {
+    background: rgba(110,231,247,0.08);
+    border-left: 3px solid var(--accent1);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin: 1.5rem 0;
+  }
+  .color-swatch {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    margin-right: 0.75rem;
+    vertical-align: middle;
+  }
+  footer {
+    text-align: center;
+    padding: 3rem 4rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--border);
+    margin-top: 4rem;
+  }
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.5rem; }
+    .case-study-container { padding: 7rem 1.5rem 3rem; }
+    .project-title { font-size: 1.8rem; }
+    .section-heading { font-size: 1.25rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">VM</div>
+  <a href="index.html#projects" class="back-btn">← Back to Portfolio</a>
+</nav>
+
+<div class="case-study-container">
+  
+  <h1 class="project-title">Bleu de <span>Chanel</span> Luxury Perfume</h1>
+  <p class="section-label">UI/UX Design Case Study</p>
+
+  <div class="content-block">
+    <h2 class="section-heading">Project Overview</h2>
+    <p>This project is a luxury perfume advertisement poster designed to create a premium branding experience for the Bleu de Chanel fragrance line.</p>
+  </div>
+
+  <div class="content-block">
+    <h2 class="section-heading">Problem Statement</h2>
+    <p>Luxury product advertisements require elegant and minimal visuals to attract customers effectively. The challenge was to convey exclusivity, sophistication, and premium quality through strategic design choices.</p>
+  </div>
+
+  <div class="content-block">
+    <h2 class="section-heading">Target Users</h2>
+    <ul>
+      <li>Luxury product buyers</li>
+      <li>Fragrance enthusiasts</li>
+      <li>Fashion-conscious audience</li>
+      <li>Premium brand consumers</li>
+    </ul>
+  </div>
+
+  <div class="content-block">
+    <h2 class="section-heading">Design Goals</h2>
+    <ul>
+      <li>Create premium brand appearance</li>
+      <li>Highlight product elegantly</li>
+      <li>Use minimal composition for maximum impact</li>
+      <li>Improve luxury feel and exclusivity</li>
+    </ul>
+  </div>
+
+  <div class="content-block">
+    <h2 class="section-heading">Colour Choice</h2>
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Colour</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="color-swatch" style="background: #1A1F4D;"></span>Dark Blue</td>
+            <td>Luxury and elegance</td>
+          </tr>
+          <tr>
+            <td><span class="color-swatch" style="background: #000000;"></span>Black</td>
+            <td>Premium appearance and sophistication</td>
+          </tr>
+          <tr>
+            <td><span class="color-swatch" style="background: #FFFFFF;"></span>White</td>
+            <td>Clear readability and contrast</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h2 class="section-heading">Typography</h2>
+    <p>Minimal and elegant typography was used to maintain luxury branding aesthetics, with careful consideration of spacing and hierarchy to convey premium quality.</p>
+  </div>
+
+  <div class="content-block">
+    <h2 class="section-heading">Final Design</h2>
+    <div class="design-highlight">
+      <p>The final poster uses a dark luxury theme with centered product placement and elegant typography to create a premium advertisement suitable for branding, print campaigns, and digital promotions. The minimalist approach ensures that the fragrance bottle becomes the undisputed hero of the composition.</p>
+    </div>
+    <img src="img/perfume.png" alt="Bleu de Chanel Luxury Perfume" class="hero-image">
+  </div>
+
+</div>
+
+<footer>
+  <p>Case Study by <strong>Vinothini M</strong> | Portfolio © 2026</p>
+</footer>
+
+</body>
+</html>
